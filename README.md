@@ -54,6 +54,8 @@ ansible-playbook main.yml --ask-become-pass
 
 Run this way, casks that need sudo don't get the password: Ansible keeps the `-K` value away from tasks. Use `bootstrap.sh` for those.
 
+After the first run, sign in to the GitHub CLI once with `gh auth login`. The playbook installs `gh` but doesn't log it in.
+
 ## Repository layout
 
 | Path | Purpose |

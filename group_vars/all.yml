@@ -24,6 +24,7 @@ setup_brew:
     - fd
     - starship
     - yamllint
+    - gh
 
   cask:
     - nikitabobko/tap/aerospace
