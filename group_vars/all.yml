@@ -23,13 +23,16 @@ setup_brew:
     - gcc
     - fd
     - starship
+    - yamllint
 
   cask:
     - nikitabobko/tap/aerospace
-    - iterm2
+    - ghostty
     - betterdisplay
     - brave-browser
-    - makemkv
+    # makemkv: Homebrew disabled the cask on 2026-09-01 because the app fails the
+    # Gatekeeper check (ad-hoc signed, not notarized). Install it by hand from
+    # https://www.makemkv.com/download/ and allow it under Privacy & Security.
     - utm
     - discord
     - whatsapp
