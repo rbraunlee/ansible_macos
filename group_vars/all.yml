@@ -29,6 +29,7 @@ setup_brew:
   cask:
     - nikitabobko/tap/aerospace
     - ghostty
+    - marta
     - betterdisplay
     - brave-browser
     # makemkv: Homebrew disabled the cask on 2026-09-01 because the app fails the
